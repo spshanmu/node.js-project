@@ -8,8 +8,8 @@ Trainerrouter.get("/", getTrainer)
 
 Trainerrouter.post("/", addTrainer)
 
-Trainerrouter.put("/", updateTrainer)
+Trainerrouter.put("/:id", updateTrainer)
 
-Trainerrouter.delete("/", deleteTrainer)
+Trainerrouter.delete("/:id", deleteTrainer)
 
 module.exports = Trainerrouter;

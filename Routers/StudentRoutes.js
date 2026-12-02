@@ -9,6 +9,6 @@ Studentrouter.post("/", addStudent)
 
 Studentrouter.put("/:id", updateStudent)
 
-Studentrouter.delete("/", deleteStudent)
+Studentrouter.delete("/:id", deleteStudent)
 
 module.exports = Studentrouter ;
