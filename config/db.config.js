@@ -15,7 +15,7 @@ const mongoose = require("mongoose");
 
 const connectdb = async () => {
     try {
-        await mongoose.connect(process.env.db_URL);
+        await mongoose.connect(process.env.MONGO_URL);
         console.log("MongoDB Atlas connected successfully");
     } catch (err) {
         console.log(err, "Database connection error");
